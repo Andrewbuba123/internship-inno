@@ -1,0 +1,11 @@
+# Зависимости
+/node_modules
+
+# Локальные заметки
+/REQUIREMENTS.md
+/HISTORY.md
+/CLAUDE.md
+/GAPS.md
+
+# Сборка
+/dist
